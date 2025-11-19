@@ -40,7 +40,7 @@ app.get("/", (req, res) => {
 // =======================
 //  Servidor
 // =======================
-const PORT = process.env.PORT || 8081;
+const PORT = process.env.PORT || 1000;
 app.listen(PORT, () =>
   console.log(`🚀 Servicio NoSQL corriendo en puerto ${PORT}`)
 );
